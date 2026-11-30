@@ -1,0 +1,11 @@
+# Upload checklist
+- [ ] Title and video match
+- [ ] Opening hook is clear
+- [ ] Captions reviewed
+- [ ] Audio checked
+- [ ] Visuals/character continuity checked
+- [ ] Thumbnail/cover reviewed
+- [ ] Description and links checked
+- [ ] Relevant hashtags
+- [ ] Publishing settings reviewed
+- [ ] Final approval
